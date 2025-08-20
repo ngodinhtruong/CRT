@@ -1,0 +1,16 @@
+vss.py
+client*/
+server*/
+fake/
+*.png
+test_vss.py
+test_crt_1.py
+test_crt_no.py
+multiprocess_crt.py
+for_crt.py
+t_crt.ipynb
+kn1.ipynb
+m.md
+new_Crt.ipynb
+crt.md
+test.ipynb
